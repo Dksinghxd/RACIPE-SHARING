@@ -36,7 +36,7 @@
     "hls.js": "^1.6.15",
     "html-react-parser": "^5.2.10",
     "lowlight": "^3.3.0",
-    "lucide-react": "^0.555.0",
+    "lucide-react": "^0.562.0",
     "plyr-react": "^5.3.0",
     "postcss": "^8.5.6",
     "prop-types": "^15.8.1",
